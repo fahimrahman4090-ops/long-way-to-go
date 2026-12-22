@@ -7,6 +7,8 @@ or your own MP4) into vertical, captioned clips ready for Shorts, Reels and
 TikTok. Everything runs on your own machine: no account, no subscription, no
 credits, nothing uploaded anywhere.
 
+> Live UI: https://long-way-to-go.vercel.app (demo page; clip rendering runs locally, see below)
+>
 > Built for bro's clipping workflow: long gameplay/stream in, ready-to-post
 > vertical clips out.
 
