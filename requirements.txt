@@ -1,0 +1,3 @@
+# Optional only - core tool needs just Python stdlib + FFmpeg
+yt-dlp
+faster-whisper
